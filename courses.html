@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses - Student Management Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+🎓 College Portal
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle active"
+href="#"
+role="button"
+data-bs-toggle="dropdown">
+Courses
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#btech">B.Tech</a></li>
+<li><a class="dropdown-item" href="#mba">MBA</a></li>
+<li><a class="dropdown-item" href="#mca">MCA</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="registration.html">Registration</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="dashboard.html">Dashboard</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="profile.html">Profile</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+<button class="btn btn-success ms-3">
+Login
+</button>
+
+</div>
+</div>
+</nav>
+
+<!-- Header -->
+<section class="bg-primary text-white text-center py-5">
+
+<div class="container">
+
+<h1 class="display-4 fw-bold">
+Our Courses
+</h1>
+
+<p class="lead">
+Choose from our undergraduate and postgraduate programs
+</p>
+
+</div>
+
+</section>
+
+<!-- Courses Section -->
+<div class="container py-5">
+
+<div class="row">
+
+<!-- B.Tech -->
+<div class="col-lg-4 col-md-6 mb-4" id="btech">
+
+<div class="card shadow h-100">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+class="card-img-top"
+style="height:220px; object-fit:cover;"
+alt="BTech">
+
+<div class="card-body">
+
+<h4 class="card-title">
+B.Tech
+<span class="badge bg-success">Popular</span>
+</h4>
+
+<p>
+Engineering program focusing on Computer Science, AI, Data Science, and IT.
+</p>
+
+<ul class="list-group list-group-flush mb-3">
+
+<li class="list-group-item">Duration: 4 Years</li>
+<li class="list-group-item">Eligibility: Intermediate / Diploma</li>
+<li class="list-group-item">Placements: High Demand</li>
+
+</ul>
+
+<button class="btn btn-primary w-100"
+data-bs-toggle="modal"
+data-bs-target="#btechModal">
+View Details
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MBA -->
+<div class="col-lg-4 col-md-6 mb-4" id="mba">
+
+<div class="card shadow h-100">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80"
+class="card-img-top"
+style="height:220px; object-fit:cover;"
+alt="MBA">
+
+<div class="card-body">
+
+<h4 class="card-title">
+MBA
+<span class="badge bg-warning text-dark">Top Rated</span>
+</h4>
+
+<p>
+Management program focusing on Finance, Marketing, HR, and Business Analytics.
+</p>
+
+<ul class="list-group list-group-flush mb-3">
+
+<li class="list-group-item">Duration: 2 Years</li>
+<li class="list-group-item">Eligibility: Graduation</li>
+<li class="list-group-item">Placements: Excellent</li>
+
+</ul>
+
+<button class="btn btn-primary w-100"
+data-bs-toggle="modal"
+data-bs-target="#mbaModal">
+View Details
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MCA -->
+<div class="col-lg-4 col-md-6 mb-4" id="mca">
+
+<div class="card shadow h-100">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+class="card-img-top"
+style="height:220px; object-fit:cover;"
+alt="MCA">
+
+<div class="card-body">
+
+<h4 class="card-title">
+MCA
+<span class="badge bg-info">Trending</span>
+</h4>
+
+<p>
+Computer Applications program focusing on software development and IT systems.
+</p>
+
+<ul class="list-group list-group-flush mb-3">
+
+<li class="list-group-item">Duration: 2 Years</li>
+<li class="list-group-item">Eligibility: BCA / Graduation</li>
+<li class="list-group-item">Placements: IT Companies</li>
+
+</ul>
+
+<button class="btn btn-primary w-100"
+data-bs-toggle="modal"
+data-bs-target="#mcaModal">
+View Details
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Why Choose Section -->
+<section class="container mb-5">
+
+<h2 class="text-center mb-4">
+Why Choose Our Courses?
+</h2>
+
+<div class="row text-center">
+
+<div class="col-md-4 mb-3">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h5>Expert Faculty</h5>
+<p>Learn from experienced industry professionals.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-3">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h5>Practical Learning</h5>
+<p>Hands-on labs and real-world projects.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-3">
+
+<div class="card shadow h-100">
+
+<div class="card-body">
+
+<h5>Placement Support</h5>
+<p>Strong placement assistance with top companies.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Alerts -->
+<div class="container mb-4">
+
+<div class="alert alert-success text-center">
+🎓 Admissions Open for All Courses
+</div>
+
+</div>
+
+<!-- Modals -->
+
+<!-- BTech Modal -->
+<div class="modal fade" id="btechModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">B.Tech Details</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Specializations: CSE, AI, Data Science, IT, Cyber Security.
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- MBA Modal -->
+<div class="modal fade" id="mbaModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">MBA Details</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Specializations: Finance, Marketing, HR, Operations, Analytics.
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- MCA Modal -->
+<div class="modal fade" id="mcaModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">MCA Details</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Advanced programming, software development, and IT systems.
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Back Home -->
+<div class="text-center mb-5">
+
+<a href="index.html" class="btn btn-secondary btn-lg">
+← Back Home
+</a>
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-4">
+
+<p class="mb-1">© 2025 Student Management Portal</p>
+<p class="mb-0">Facebook | Instagram | LinkedIn</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
